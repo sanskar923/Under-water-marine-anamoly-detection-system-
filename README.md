@@ -10,6 +10,9 @@
 
 **AquaScan AI** is an advanced littoral intelligence, marine hazard clearance, and autonomous hydrographic survey workstation. It converts raw high-frequency side-scan sonar (SSS) imagery, coastal oceanographic sensor data, molecular environmental DNA (eDNA) sequences, and vessel AIS tracking into real-time subsea clearance directives, diver safety parameters, and maritime danger alerts.
 
+## 🚀 Live Demo
+[View Live Application](https://aquascan-ai-three.vercel.app)
+
 ---
 
 ## 🏛️ System Architecture & 6 Core Pillars
